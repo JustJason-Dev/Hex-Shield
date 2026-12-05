@@ -1,7 +1,7 @@
 Config = {}
 Config.Duration = 10000 -- milliseconds; 0 = until toggled off
-Config.Alpha = 77 -- 0-255; approximately 30% opacity
-Config.Size = 3.0 -- sphere diameter in meters
+Config.Alpha = 33 -- 0-255; sphere opacity
+Config.Size = 1.5 -- sphere diameter in meters
 Config.Height = 0.15 -- offset relative to ped origin
 Config.DrawDistance = 60.0
 Config.DefaultColor = 6
